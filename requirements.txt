@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+yfinance
+plotly
+transformers
+torch
+scikit-learn
+xgboost
+nsetools
+newsapi-python
+tensorflow
